@@ -2,20 +2,28 @@
 
 **Microsoft Entra ID | SC-300 aligned | Work in progress**
 
-This lab models a joiner, mover and leaver lifecycle using fictional identities in a test tenant. The goal is to build and verify least-privilege access step by step.
+A joiner, mover and leaver lab with fictional identities in a test tenant.
 
-## Architecture and scope
+## Architecture and status
 
-Current: fictional disabled employee -> assigned employee security group. Planned: group-based access to a test app -> access controls -> review and offboarding. The group is not a privileged role; no app or role access was selected at creation.
+Verified: disabled lab employee → assigned security group. A non-gallery test app was created separately; no app assignment or SSO was configured by us.
 
-## Build log
+Planned: group-based app access → access controls → review and offboarding. No authentication, app access or governance test has been completed.
 
-On 28 December 2026, the lab security group was created with assigned membership and initially no members or owners. A fictional member account was created with sign-in disabled and no assignments selected. The portal reported that the member was added to the group; the list still showed zero after refresh, so independent read-back remains pending.
+## Build log and verification
 
-## Verification and next steps
+On 28 December 2026, an assigned security group and fictional member account were created. The group member list later showed one member, SC300 Lab Employee 01.
 
-Pending: read back the account state and membership; test a least-privilege app assignment; evaluate MFA and Conditional Access in a lab scope where licensed; review access and demonstrate offboarding and audit evidence. No authentication, app access or governance test has been claimed as complete.
+The user overview showed Disabled, one group, and zero applications, roles and licenses. The portal reported SC300-Lab-Test-App added successfully; its assignment and configuration read-back remains pending.
 
-## Evidence and references
+## Evidence
 
-Sanitized screenshots are pending review. Credentials, tenant identifiers and real user details are excluded. Reference: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300
+These cropped notifications show portal responses, not independent proof of the full configuration.
+
+![Member added notification](sc300-member-added.png)
+
+![Test app created notification](sc300-app-created.png)
+
+Credentials, tenant identifiers and real user details are excluded.
+
+Reference: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300
